@@ -1,0 +1,85 @@
+.eon-slide-group {
+    background-color: #fff;
+    border: 1px solid #ccd0d4;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-left: 4px solid #0073aa;
+    border-radius: 4px;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.eon-slide-group h3 {
+    margin-top: 0;
+    font-size: 18px;
+    color: #1d2327;
+    margin-bottom: 15px;
+}
+
+.eon-slide-group label {
+    display: block;
+    font-weight: 600;
+    margin-top: 12px;
+    margin-bottom: 4px;
+    color: #23282d;
+}
+
+.eon-slide-group input[type="text"],
+.eon-slide-group textarea {
+    width: 100%;
+    padding: 8px 10px;
+    font-size: 14px;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    background-color: #fff;
+    box-sizing: border-box;
+}
+
+.eon-slide-group input[type="text"]:focus,
+.eon-slide-group textarea:focus {
+    outline: none;
+    border-color: #0073aa;
+    box-shadow: 0 0 0 1px #0073aa;
+}
+
+.eon-slide-group textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.eon-slide-group hr {
+    margin-top: 25px;
+    border: none;
+    border-top: 1px solid #e2e4e7;
+}
+
+#eon-add-slide {
+    background-color: #0073aa;
+    color: #fff;
+    font-weight: 600;
+    padding: 8px 16px;
+    font-size: 13px;
+    border: none;
+    border-radius: 3px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+#eon-add-slide:hover {
+    background-color: #006799;
+}
+
+.eon-remove-slide {
+    margin-top: 15px;
+    background: #b32d2e;
+    color: #fff;
+    font-weight: 600;
+    padding: 6px 12px;
+    font-size: 13px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.eon-remove-slide:hover {
+    background: #9a2324;
+}

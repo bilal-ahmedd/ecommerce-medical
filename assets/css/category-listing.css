@@ -1,0 +1,114 @@
+.eon-category-wrapper p{
+    display: none !important;
+}
+.eon-category-wrapper {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin: 40px 0;
+}
+.eon-category-card a {
+    padding: 30px !important;
+}
+.eon-category-card {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+}
+
+.eon-category-card:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transform: translateY(-5px);
+}
+
+.eon-category-card img {
+    margin: 0;
+    padding: 0;
+    border-bottom: 1px solid #eee;
+    width: 100%;
+    object-fit: contain;
+    background: #fff;
+}
+
+.eon-category-card h4 {
+    font-size: 16px;
+    margin: 15px 0;
+    color: #333;
+    padding: 0 10px;
+    flex-grow: 1;
+}
+.eon-no-product-found {
+    text-align: center;
+    background-color: #fff3cd;
+    color: #856404;
+    border: 1px solid #ffeeba;
+    padding: 20px 30px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 500;
+    margin: 40px auto;
+    max-width: 600px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    display: inline-block;
+}
+
+.eon-no-product-found::before {
+    content: "😕";
+    display: block;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+.eon-subcategory-loadmore-wrap {
+    text-align: center;
+    margin-bottom: 30px;
+}
+#eon-load-more-subcategories {
+    background: #0a5694;
+    padding: 10px;
+    color: #fff;
+    cursor: pointer;
+    border: unset;
+    border-radius: 4px;
+}
+.eon-discipline-category-heading-wrap {
+    text-align: center;
+    margin: 60px auto 30px;
+    padding: 20px 0;
+}
+
+.eon-discipline-category-heading {
+    font-size: 28px;
+    font-weight: 600;
+    color: #0a5694;
+    margin: 0;
+    line-height: 1.4;
+}
+
+.eon-discipline-category-heading span {
+    color: #222;
+    font-weight: 700;
+}
+
+@media (max-width: 1024px) {
+    .eon-category-wrapper {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .eon-category-wrapper {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .eon-category-wrapper {
+        grid-template-columns: 1fr;
+    }
+}

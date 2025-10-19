@@ -1,0 +1,704 @@
+/* General Header Styles */
+.eon-header-top {
+    padding: 0 50px; /* Left and right padding */
+    height: 100px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+}
+
+.eon-logo {
+  float: left;
+  width: 25%; 
+  text-align: left;
+}
+
+.eon-logo img {
+  height: 50px;
+}
+
+.eon-contact {
+  float: left;
+  width: 35%; 
+  display: flex;
+}
+
+.eon-contact span {
+    margin-right: 20px;
+    font-size: 14px;
+    color: #333;
+}
+.eon-contact-wrapper {
+    display: grid;
+}
+.eon-contact p {
+    display: none;
+}
+.eon-header-email-wrapper,
+.eon-header-num-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+/*Search section*/
+
+.eon-search-container {
+  display: flex;
+  align-items: center;
+  width: 40%;
+  justify-content: right;
+}
+
+.eon-search-product-wrap {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background-color: #f8f9fa;
+  padding: 12px 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  width: 450px;
+}
+
+.eon-header-btn {
+    border: none;
+    outline: none;
+    background-color: transparent;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+i.fa-spinner {
+    animation: rotateIcon 2s linear infinite;
+    display: inline-block;
+    transform: scaleX(-1);
+  }
+  
+  @keyframes rotateIcon {
+    0% {
+      transform: scaleX(-1) rotate(0deg);
+    }
+    100% {
+      transform: scaleX(-1) rotate(-360deg);
+    }
+  }
+
+.search-icon {
+  font-size: 18px;
+  color: #495057;
+  margin-right: 10px;
+}
+
+.search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  background-color: transparent;
+  color: #495057;
+}
+
+.search-input::placeholder {
+  color: #868e96;
+}
+
+.eon-icon-container {
+  display: flex;
+  gap: 10px;
+  margin-left: 10px;
+}
+
+.eon-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: #0a5694;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+.dashicons-admin-users {
+    border: 1px solid #8184A9;
+    color: #8184A9;
+    background: #fff;
+}
+.eon-search-container p {
+    display: none;
+}
+/*search section end*/
+.eon-contact-wrapper span:nth-child(1),
+.eon-header-num-wrapper span:nth-child(1){
+    font-weight: 500;
+}
+.eon-contact-wrapper span:nth-child(2),
+.eon-header-num-wrapper span:nth-child(2){
+    color: #808080;
+}
+.eon-contact .eon-contact-item {
+    margin-right: 5px;
+    vertical-align: middle;
+    color: #fff;
+    background: #0a5694;
+    border-radius: 50%;
+    padding: 3px 6px 3px 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.eon-search-account {
+    display: flex;
+    align-items: center;
+}
+.eon-search-account input {
+    padding: 8px 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-right: 10px;
+}
+.eon-search-account input:focus {
+    outline: none;
+    border-color: #0073aa;
+}
+.eon-search-account .dashicons {
+    font-size: 18px;
+    color: #0073aa;
+}
+
+/* Navigation Styles */
+.eon-navigation {
+    background-color: #f7f7f7;
+    padding: 20px 50px;
+    position: relative;
+    display: flex
+;
+    align-items: center;
+    justify-content: space-between;
+}
+.eon-navigation-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.eon-navigation ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.eon-navigation ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+.eon-navigation ul li a:hover {
+    color: #0073aa;
+}
+
+.eon-sub-menu-list-wrapper {
+    padding-left: 30px;
+    padding-right: 15px;
+    padding-bottom: 15px;
+    margin: 0 auto;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    position: relative;
+    display: flex;
+}
+.eon-main-list-wrapper {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #ffffff;
+    box-shadow: 0 4px 5px rgba(0, 0, 0, 0.05);
+    list-style: none;
+    z-index: 1000;
+    border-radius: 4px;
+    width: 100%;
+    height: 350px;
+    overflow-x: auto;
+}
+.eon-navigation ul .eon-list-item:hover > .eon-main-list-wrapper {
+    display: block; 
+}
+.eon-navigation ul li ul li a {
+    color: #333;
+    font-size: 14px;
+    display: block;
+    padding: 5px 10px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+.eon-navigation ul li ul li a:hover {
+    color: #0073aa;
+    background-color: #f4f4f4;
+}
+
+/* Nested Submenu Styles */
+
+.eon-navigation ul li ul li ul li a {
+    padding: 5px 10px;
+    color: #333;
+}
+.eon-navigation p,
+.eon-navigation br {
+    display: none !important;
+}
+.eon-list-item {
+    display: flex;
+    align-items: center;
+}
+.eon-sub-list-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    border-bottom: 1px solid #F5F5F5;
+    position: unset;
+    width: 41.6666666667%;
+    border: none;
+    cursor: pointer;
+}
+.eon-sub-list-item:hover {
+    background-color: #f4f4f4;
+}
+.eon-arrow-sub-menu  {
+    background: #fff;
+    box-shadow: rgba(0, 0, 0, 0.06) 0px 2px 4px 0px inset;
+    border-radius: 50%;
+    padding: 3px;
+    color: #0A5694;
+}
+.eon-header .eon-main-list-wrapper {
+    margin-top: -20px;
+    border-top: 20px solid #f7f7f7;
+    padding-top: 30px;
+}
+.eon-sub-nest-menu {
+    display: none;
+    position: absolute;
+    left: 45%;
+    top: 1em;
+}
+.eon-list-item.open .eon-main-list-wrapper {
+    display: block;
+}
+.sub-menu-header {
+    color: #0A5694;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+/*button UI*/
+.eon-button-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    right: 50px;
+    z-index: 9999;
+}
+
+.eon-contact-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f0f8ff;
+    border: 1px solid #A5C1D8;
+    color: #0A5694;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    outline: none;
+}
+
+.eon-contact-button:hover {
+  background-color: #e3f2fd;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.eon-contact-button .dashicons {
+  margin-left: 10px;
+  font-size: 18px; 
+}
+
+/* Tablet & Mobile View */
+.eon-menu-toggle {
+    display: none;
+}
+.eon-mobile-sub-nest-menu {
+    display: none;
+    padding-left: 10px !important;
+}
+.eon-mobile-navigation-wrapper br,
+.eon-mobile-navigation-wrapper p {
+    display: none;
+}
+
+.eon-navigation.mobile-menu {
+    position: absolute;
+    top: 102px;
+    left: 0;
+    width: 100%;
+    background: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    padding: 15px 0;
+}
+
+.eon-mobile-navigation-wrapper {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.eon-mobile-list-item {
+    padding: 12px 20px;
+    border-bottom: 1px solid #ddd;
+    position: relative;
+}
+
+.eon-mobile-list-item a {
+    text-decoration: none;
+    color: #333;
+    font-size: 20px !important;
+    display: block;
+}
+
+.eon-arrow-mobile-menu {
+    position: absolute;
+    right: 20px;
+    transform: translateY(-50%);
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    top: 20px;
+}
+
+.eon-mobile-main-list-wrapper {
+    max-height: 300px;
+    overflow-y: auto;
+    border-left: 2px solid #f0f0f0;
+    padding-left: 10px;
+    margin-top: 10px;
+    scrollbar-width: thin;
+    scrollbar-color: #0A5694 #f5f5f5;
+    display: none;
+}
+/* Custom Scrollbar for WebKit browsers */
+.eon-mobile-main-list-wrapper::-webkit-scrollbar {
+    width: 8px;
+}
+
+.eon-mobile-main-list-wrapper::-webkit-scrollbar-track {
+    background: #f5f5f5;
+    border-radius: 5px;
+}
+
+.eon-mobile-main-list-wrapper::-webkit-scrollbar-thumb {
+    background: #0A5694;
+    border-radius: 5px;
+}
+
+.eon-menu-toggle {
+    display: none;
+    cursor: pointer;
+    font-size: 24px;
+    padding: 10px;
+}
+.eon-mobile-sub-list-item {
+    position: relative;
+}
+.eon-mobile-sub-list-item a {
+    font-size: 18px !important;
+}
+.eon-mobile-sub-nest-menu a {
+    font-size: 16px !important;
+}
+.eon-arrow-mobile-sub-menu {
+    position: absolute;
+    right: 20px;
+    transform: translateY(-50%);
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    top: 20px;
+}
+.dashicons-arrow-down.active {
+    display: block;
+}
+
+.mobile-search-button {
+    display: none;
+    color: #495057;
+    cursor: pointer;
+}
+
+.eon-search-modal {
+    display: none;
+    z-index: 100000 !important;
+    position: fixed !important;
+    top: 50% !important;
+    left: 50% !important;
+    transform: translate(-50%, -50%);
+    width: 100% !important;
+    height: 100% !important;
+    background: rgba(0, 0, 0, 0.7);
+    opacity: 1 !important;
+    backdrop-filter: blur(10px) !important;
+}
+
+.eon-search-modal-box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 20px;
+    border-radius: 12px;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#eon-search-close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 20px;
+    color: #333;
+    cursor: pointer;
+    background: #f0f0f0;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+#eon-search-close-btn:hover {
+    background: #ff4d4d;
+    color: #fff;
+}
+
+@media screen and (min-width: 1024px) and (max-width: 1210px) {
+    .eon-search-container {
+        width: 32%;
+    }
+    .eon-contact {
+        width: 43%;
+    }
+    .eon-header-top {
+        padding: 0 25px;
+    }
+}
+@media screen and (max-width: 1024px) {
+    .eon-logo {
+        width: 95%;
+    }
+    .eon-contact {
+        display: none;
+    }
+    .eon-search-container {
+        display: none;
+    }
+    .eon-header-top {
+        padding: 0 20px;
+    }
+
+    .mobile-search-button {
+        border: none;
+        outline: none;
+        background-color: transparent;
+        display: flex;
+    }
+
+    .eon-navigation {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #fff;
+        display: none;
+        flex-direction: column;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .eon-navigation-wrapper {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .eon-list-item {
+        width: 100%;
+        text-align: center;
+        padding: 10px;
+    }
+
+    .eon-button-container {
+        text-align: center;
+        padding: 10px 0;
+    }
+
+    /* Hamburger Icon */
+    .eon-menu-toggle {
+        display: block;
+        font-size: 24px;
+        cursor: pointer;
+        padding: 10px;
+    }
+
+    .eon-menu-toggle .dashicons {
+        font-size: 30px;
+        color: #0A5694;
+    }
+
+    .eon-navigation.active {
+        display: flex;
+    }
+    .eon-navigation {
+        display: none;
+    }
+
+    .eon-header-top .eon-menu-toggle {
+        display: block;
+    }
+}
+@media (max-width: 768px) {
+    .desktop-menu {
+        display: none;
+    }
+
+    .eon-menu-toggle {
+        display: block;
+    }
+}
+@media screen and ( min-width: 1024px ) {
+    .eon-navigation.mobile-menu {
+        display: none;
+    }
+}
+/*Searching box*/
+.eon-search-product-wrap {
+    position: relative;
+}
+.search-results-dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #fff;
+    width: 100%;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    z-index: 99999;
+    max-height: 350px;
+    overflow-y: auto;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@media (max-width: 480px) {
+    .search-results-dropdown {
+        max-width: 100%;
+    }
+}
+
+.search-results-dropdown ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.search-results-dropdown .section-title {
+    font-size: 14px;
+    font-weight: bold;
+    color: #555;
+    padding: 10px 15px;
+    background: #f9f9f9;
+    border-bottom: 1px solid #ddd;
+}
+
+.search-results-dropdown .search-item {
+    padding: 10px 15px;
+    display: flex;
+    align-items: center;
+    transition: background 0.3s;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.search-results-dropdown .search-item a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.search-results-dropdown .search-item:hover {
+    background: #f8f8f8;
+}
+
+.search-results-dropdown .search-item img {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    margin-right: 12px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+}
+
+.search-results-dropdown .search-item p {
+    font-size: 12px;
+    color: #777;
+    margin-top: 5px;
+}
+
+.search-results-dropdown .no-results {
+    text-align: center;
+    color: #888;
+    padding: 15px;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.search-results-dropdown::-webkit-scrollbar {
+    width: 8px;
+}
+
+.search-results-dropdown::-webkit-scrollbar-track {
+    background: #f5f5f5;
+    border-radius: 5px;
+}
+
+.search-results-dropdown::-webkit-scrollbar-thumb {
+    background: #0A5694;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.search-results-dropdown::-webkit-scrollbar-thumb:hover {
+    background: #0A5694;
+}
+
+.search-results-dropdown {
+    scrollbar-width: thin;
+    scrollbar-color: #0A5694 #f5f5f5;
+}
